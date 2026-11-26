@@ -524,3 +524,12 @@ footer {
     font-size: 14px;
 }
 
+
+/* WRITING SAMPLE BUTTONS */
+
+.sample-link {
+    display: inline-block;
+    margin-top: 18px;
+    font-size: 13px;
+}
+
